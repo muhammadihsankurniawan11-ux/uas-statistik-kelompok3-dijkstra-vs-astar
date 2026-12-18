@@ -12,9 +12,9 @@ Proyek ini menguji apakah rata-rata waktu pencarian rute A* lebih rendah daripad
 
 | Folder | Isi |
 |---|---|
-| `anggota1-benchmark` | Script benchmark, data mentah, dan prosedur eksperimen |
-| `anggota2-deskriptif` | Pembersihan data, statistik deskriptif, dan grafik |
-| `anggota3-uji-hipotesis` | Uji asumsi, uji hipotesis, confidence interval, dan effect size |
+| `Amel` | Anggota 1: Script benchmark, data mentah, dan prosedur eksperimen |
+| `Mail` | Anggota 2: Pembersihan data, statistik deskriptif, dan grafik |
+| `Ihsan` | Anggota 3: Uji asumsi, uji hipotesis, confidence interval, dan effect size |
 
 `hasil_benchmark.csv` berisi 30 pasang data (median lima ulangan). `hasil_benchmark_detail.csv` berisi 300 pengukuran individual.
 
@@ -49,11 +49,11 @@ Pada kondisi yang diuji, A* signifikan lebih cepat daripada Dijkstra.
 ```
 python -m pip install -r requirements.txt
 
-cd anggota2-deskriptif
+cd Mail
 python analisis_deskriptif.py
 
-cd ../anggota3-uji-hipotesis
+cd ../Ihsan
 python analisis_hipotesis.py
 ```
 
-Untuk mengulang benchmark, jalankan `python benchmark.py` di `anggota1-benchmark`. Perintah ini menimpa data di folder tersebut, dan hasil waktunya dapat berbeda di setiap komputer.
+Untuk mengulang benchmark, jalankan `python benchmark.py` di `Amel`. Perintah ini menimpa data di folder tersebut, dan hasil waktunya dapat berbeda di setiap komputer.
