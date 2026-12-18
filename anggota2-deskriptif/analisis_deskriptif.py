@@ -35,6 +35,7 @@ bersih["selisih_waktu_ms"] = bersih["waktu_astar_ms"] - bersih["waktu_dijkstra_m
 bersih.to_csv("data_bersih.csv", index=False)
 with open("log_pembersihan.txt", "w") as f:
     f.write("\n".join(f"{k}: {v}" for k, v in cek.items()))
+    f.write("\n\nKeputusan: tidak ada baris yang dibuang. Outlier (aturan IQR 1,5x) dipertahankan; lihat daftar_outlier.csv.")
 
 # 2. Statistik deskriptif dan outlier
 def batas(x):
@@ -50,7 +51,7 @@ for nama, kol in [("Waktu Dijkstra (ms)", waktu[0]), ("Waktu A* (ms)", waktu[1])
     m = stats.t.ppf(.975, len(x) - 1) * x.std() / np.sqrt(len(x))
     out = bersih[(x < lo) | (x > hi)]
     baris.append({"variabel": nama, "n": len(x), "mean": x.mean(), "median": x.median(),
-                  "SD": x.std(), "min": x.min(), "Q1": q1, "Q3": q3, "max": x.max(),
+                  "SD": x.std(), "varians": x.var(), "min": x.min(), "Q1": q1, "Q3": q3, "max": x.max(),
                   "IQR": q3 - q1, "CI95_bawah": x.mean() - m, "CI95_atas": x.mean() + m,
                   "jumlah_outlier": len(out)})
     outlier += [{"variabel": nama, "skenario": r["iterasi"], "nilai": r[kol]}
@@ -77,7 +78,8 @@ axes[0].set_ylabel("Jumlah skenario")
 simpan(fig, "histogram.png")
 
 fig, ax = plt.subplots(figsize=(6, 4.5))
-bp = ax.boxplot([bersih[k] for k in waktu], patch_artist=True)
+bp = ax.boxplot([bersih[k] for k in waktu], patch_artist=True,
+                medianprops=dict(color="#B00020", linewidth=2.2))  # median merah tua, terlihat di kotak biru dan oranye
 for kotak, c in zip(bp["boxes"], W):
     kotak.set_facecolor(c)
 ax.set_xticks([1, 2], ALGO)

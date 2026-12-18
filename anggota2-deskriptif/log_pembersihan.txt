@@ -6,3 +6,5 @@ waktu <= 0: 0
 status gagal: 0
 panjang jalur berbeda: 0
 baris dipakai: 30
+
+Keputusan: tidak ada baris yang dibuang. Outlier (aturan IQR 1,5x) dipertahankan; lihat daftar_outlier.csv.
