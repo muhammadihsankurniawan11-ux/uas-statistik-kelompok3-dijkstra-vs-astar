@@ -1,0 +1,8 @@
+baris mentah: 30
+baris duplikat: 0
+skenario duplikat: 0
+sel kosong: 0
+waktu <= 0: 0
+status gagal: 0
+panjang jalur berbeda: 0
+baris dipakai: 30

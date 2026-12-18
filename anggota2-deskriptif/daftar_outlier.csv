@@ -1,0 +1,7 @@
+variabel,skenario,nilai
+Waktu Dijkstra (ms),1,35.2879
+Waktu Dijkstra (ms),4,32.84
+Waktu Dijkstra (ms),6,32.5501
+Waktu Dijkstra (ms),28,32.6289
+Node Dijkstra,5,8064.0
+Node Dijkstra,17,8065.0

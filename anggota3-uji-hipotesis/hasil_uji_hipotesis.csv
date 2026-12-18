@@ -1,0 +1,23 @@
+﻿ukuran,nilai
+Jumlah pasangan (n),30
+Mean Dijkstra (ms),30.4385
+Mean A* (ms),21.2452
+Mean selisih A* - Dijkstra (ms),-9.1934
+SD selisih (ms),2.9393
+Shapiro-Wilk selisih: W,0.9783
+Shapiro-Wilk selisih: p-value,0.7801
+Levene: F,21.9441
+Levene: p-value,1.739e-05
+Paired t-test: t-hitung,-17.1311
+Paired t-test: df,29
+Paired t-test: t-kritis (satu arah),-1.6991
+Paired t-test: p-value (satu arah),5.207e-17
+Wilcoxon: W,0.0000
+Wilcoxon: p-value (satu arah),9.313e-10
+95% CI selisih: batas bawah (ms),-10.2909
+95% CI selisih: batas atas (ms),-8.0958
+Cohen's d (berpasangan),-3.1277
+Waktu A* lebih rendah (%),30.20
+Alpha,0.05
+Uji utama,Paired t-test
+Keputusan,Tolak H0
