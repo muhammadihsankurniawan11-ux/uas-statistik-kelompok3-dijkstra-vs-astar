@@ -12,9 +12,9 @@ Proyek ini menguji apakah rata-rata waktu pencarian rute A* lebih rendah daripad
 
 | Folder | Isi |
 |---|---|
-| `benchmark` | Anggota 1: Script benchmark, data mentah, dan prosedur eksperimen |
-| `deskriptif` | Anggota 2: Pembersihan data, statistik deskriptif, dan grafik |
-| `uji-hipotesis` | Anggota 3: Uji asumsi, uji hipotesis, confidence interval, dan effect size |
+| `benchmark` | Amel (Anggota 1): Script benchmark, data mentah, dan prosedur eksperimen |
+| `deskriptif` | Mail (Anggota 2): Pembersihan data, statistik deskriptif, dan grafik |
+| `uji-hipotesis` | Ihsan (Anggota 3): Uji asumsi, uji hipotesis, confidence interval, dan effect size |
 
 `hasil_benchmark.csv` berisi 30 pasang data (median lima ulangan). `hasil_benchmark_detail.csv` berisi 300 pengukuran individual.
 
