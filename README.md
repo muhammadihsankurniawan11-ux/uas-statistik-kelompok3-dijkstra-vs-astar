@@ -1,6 +1,6 @@
 # Dijkstra vs A* pada Grid Map
 
-Proyek UAS Statistik, Kelompok 8, Topik 08. Teknik Informatika, UIN Sultan Syarif Kasim Riau.
+Proyek UAS Statistik, Kelompok 3, Topik 08. Teknik Informatika, UIN Sultan Syarif Kasim Riau.
 
 Proyek ini menguji apakah rata-rata waktu pencarian rute A* lebih rendah daripada Dijkstra pada peta yang sama.
 
